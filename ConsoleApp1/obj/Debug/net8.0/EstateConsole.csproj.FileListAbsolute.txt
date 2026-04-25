@@ -1,0 +1,6 @@
+C:\Users\st310-04\Desktop\MDK.01.01\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\EstateConsole.csproj.AssemblyReference.cache
+C:\Users\st310-04\Desktop\MDK.01.01\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\EstateConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st310-04\Desktop\MDK.01.01\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\EstateConsole.AssemblyInfoInputs.cache
+C:\Users\st310-04\Desktop\MDK.01.01\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\EstateConsole.AssemblyInfo.cs
+C:\Users\st310-04\Desktop\MDK.01.01\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\EstateConsole.csproj.CoreCompileInputs.cache
+C:\Users\st310-04\Desktop\MDK.01.01\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\EstateConsole.sourcelink.json
